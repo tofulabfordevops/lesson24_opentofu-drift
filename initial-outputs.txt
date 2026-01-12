@@ -1,0 +1,4 @@
+bucket_arn = "arn:aws:s3:::drift-lab-a8167914"
+bucket_name = "drift-lab-a8167914"
+security_group_id = "sg-08523eef42aeafb94"
+security_group_name = "drift-demo-sg-a8167914"
